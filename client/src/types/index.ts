@@ -69,8 +69,10 @@ export interface Achievement {
   order: number;
 }
 
-export interface ContactMessage {
+export interface ContactMessageReply {
   _id: string;
+  parentId?: string;
+  sender: "visitor" | "admin";
   name: string;
   email: string;
   subject: string;
@@ -78,6 +80,21 @@ export interface ContactMessage {
   read: boolean;
   createdAt: string;
 }
+
+export interface ContactMessage {
+  _id: string;
+  conversationId?: string;
+  sender?: "visitor" | "admin";
+  name: string;
+  email: string;
+  subject: string;
+  message: string;
+  read: boolean;
+  createdAt: string;
+  updatedAt?: string;
+  replies?: ContactMessageReply[];
+}
+
 
 export interface Profile {
   _id: string;
