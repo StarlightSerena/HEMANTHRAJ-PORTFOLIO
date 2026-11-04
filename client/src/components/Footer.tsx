@@ -7,7 +7,7 @@ export default function Footer() {
   const { data: profile } = useFetch<Profile>(() => api.get<Profile>("/profile"), []);
   const year = new Date().getFullYear();
 
-  const name = profile?.name || "Hemanth Raj";
+  const name = profile?.name || "Hemanth Raj P";
   const resumeUrl = profile?.resumeUrl || "/resume.pdf";
 
   const socialLinks = [

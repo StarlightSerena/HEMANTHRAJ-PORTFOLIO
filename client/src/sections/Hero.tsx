@@ -7,12 +7,13 @@ import type { Profile } from "@/types";
 export default function Hero() {
   const { data: profile } = useFetch<Profile>(() => api.get<Profile>("/profile"), []);
 
-  const name = profile?.name || "Hemanth Raj";
-  const role = profile?.role || "Full Stack Developer | AWS Cloud Developer";
+  const name = profile?.name || "Hemanth Raj P";
+  const role = profile?.role || "Full Stack Developer | Cloud & DevOps Engineer";
   const headline = profile?.headline || "Building scalable web applications and cloud-powered solutions.";
-  const subtitle = profile?.heroSubtitle || profile?.bio || "Passionate Full Stack Developer focused on building efficient, user-friendly and real-world applications using modern web technologies and AWS.";
+  const subtitle = profile?.heroSubtitle || profile?.bio || "MCA student at Jain University (3rd Sem, 2027 batch) passionate about full-stack engineering, AWS & Azure cloud architecture, Docker, Kubernetes, and AI integration.";
   const availability = profile?.availabilityStatus || "Open to opportunities";
   const resumeUrl = profile?.resumeUrl || "/resume.pdf";
+
 
   // Build configured social links list dynamically
   const socialLinks = [
@@ -127,7 +128,7 @@ export default function Hero() {
 {`const developer = {
   name: "${name}",
   role: "${role.split("|")[0].trim()}",
-  stack: ["React", "TypeScript", "Node.js", "MongoDB", "AWS"],
+  stack: ["React", "TypeScript", "Node.js", "AWS", "Azure", "Kubernetes"],
   status: "${availability}"
 };
 
@@ -144,7 +145,7 @@ deploy(developer.stack);`}
               </div>
               <div className="rounded-xl bg-sky-50 dark:bg-sky-900/20 p-3 flex flex-col items-center gap-1.5">
                 <Cloud className="w-4 h-4 text-sky-600 dark:text-sky-400" />
-                <span className="text-[11px] font-medium text-slate-600 dark:text-slate-300">AWS Cloud</span>
+                <span className="text-[11px] font-medium text-slate-600 dark:text-slate-300">Cloud & DevOps</span>
               </div>
             </div>
           </div>

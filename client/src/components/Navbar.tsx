@@ -25,7 +25,7 @@ export default function Navbar() {
   const { theme, toggleTheme } = useTheme();
   const active = useScrollSpy(NAV_ITEMS.map((n) => n.id));
 
-  const name = profile?.name || "Hemanth Raj";
+  const name = profile?.name || "Hemanth Raj P";
   const githubUrl = profile?.githubUrl || "https://github.com/StarlightSerena";
   const resumeUrl = profile?.resumeUrl || "/resume.pdf";
 
